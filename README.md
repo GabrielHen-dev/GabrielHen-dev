@@ -1,52 +1,29 @@
-<h1 align="center">Olá! 👋 Eu sou Gabriel Henrique</h1>
+# Gabriel Henrique
 
-<p align="center">
-  <strong>Estudante de Análise e Desenvolvimento de Sistemas • CESAR School</strong>
-</p>
+Sou desenvolvedor full stack na CactoWeb, uma software house do Recife. Crio telas em React, construo APIs em Strapi e integro modelos de IA aos sistemas que desenvolvemos, com chatbots, agentes e leitura de documentos.
 
-<p align="center">
-  Apaixonado por tecnologia, desenvolvimento de software e resolução de problemas.
-</p>
+Curso Análise e Desenvolvimento de Sistemas na CESAR School e passei por residências tecnológicas na Capgemini e na Avanade. Na mais recente, fui Tech Lead de um squad de seis pessoas.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&duration=3000&color=38BDF8&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full+Stack+em+Forma%C3%A7%C3%A3o;Java+%7C+Python+%7C+JavaScript;React+%7C+Node.js;Sempre+Aprendendo+Algo+Novo."/>
-</p>
+[Portfólio](https://portifolio.torreszx.space) | [LinkedIn](https://www.linkedin.com/in/gabriel-henrique-2289aa350) | [E-mail](mailto:gabriel.henrique061@outlook.com)
 
-## 💻 Tecnologias
+## Projetos
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,angular,nodejs,git,github,vscode,idea,figma,oracle" />
-<br>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres" />
-<img height="48" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-</p>
+**[Balaio](https://github.com/balaio-projeto)** ([ver no ar](https://balaio.torreszx.space))<br>Marketplace de artesanato de Pernambuco, feito em uma equipe de seis pessoas, com microsserviços em Java. Fiz a maior parte do front-end em Next.js e do serviço de comunidade, além do frete por CEP, do rastreio e do cache com Redis.
 
+**[ViaFlux Mobilidade](https://github.com/GabrielHen-dev/ViaFlux_Mobilidade)**<br>Plataforma de gestão de chamados em Next.js e Spring Boot, um caso simulado da residência da Avanade. Fui Tech Lead e desenvolvi o login, o controle de prazos, os anexos, o Kanban e o chat.
 
-## 📊 Estatísticas
+**[Arena Hub](https://github.com/lucaschavessf/Arena-Hub)**<br>Plataforma de eventos para a Arena Pernambuco em Vue 3 e Spring Boot, feita em equipe. Trabalhei nas telas e no back-end, e integrei o checkout com Mercado Pago e um agente de IA com Gemini.
 
-<p align="center">
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=GabrielHen-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
+**[Portfólio](https://github.com/GabrielHen-dev/Portifolio-V2)** ([ver no ar](https://portifolio.torreszx.space))<br>Meu site, feito do banco de dados ao deploy em React, Fastify e PostgreSQL. Tem um painel próprio para editar o conteúdo, com login em dois fatores.
 
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GabrielHen-dev&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+## Tecnologias
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=GabrielHen-dev&theme=tokyonight&hide_border=true"/>
-</p>
+| Área | O que uso |
+|---|---|
+| Front-end | React, Next.js, Vue 3, Angular, TypeScript, Tailwind CSS |
+| Back-end | Node.js, Strapi, Fastify, Java, Spring Boot, microsserviços, Python |
+| Inteligência artificial | OpenAI, Claude, Gemini, LangChain4j, agentes, RAG |
+| Banco de dados | PostgreSQL, MySQL, SQLite, MongoDB, Oracle, Redis, Supabase |
+| Infraestrutura | Docker, Dokploy, Git, GitHub |
 
-
-## 🌐 Contato
-
-<p align="center">
-<a href="https://www.linkedin.com/in/gabriel-henrique-2289aa350">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:gabriel.henrique061@outlook.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/g_henriques2_/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-</p>
+![Ícones de React, Next.js, Vue, Angular, TypeScript, Tailwind CSS, Node.js, Java, Spring, Python, PostgreSQL, Redis e Docker](https://skillicons.dev/icons?i=react,nextjs,vue,angular,ts,tailwind,nodejs,java,spring,py,postgres,redis,docker)
